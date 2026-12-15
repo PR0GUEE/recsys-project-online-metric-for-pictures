@@ -1,0 +1,14 @@
+{
+  "split": "fit only, slates.load_slates_at_depths, original positions 1-30",
+  "candidates": 394139,
+  "requests": 27995,
+  "users": 6587,
+  "queries": 25391,
+  "empty_query_rows": 0,
+  "tied_position_rows": 344,
+  "tied_user_note_start_rows": 0,
+  "gradients": "A = 1-2, B = later. Query frequencies count distinct fit request keys with candidates after features._normalize_text. Raw CTR pools impressions. Matched CTR averages unit CTRs equally, including zero-click units meeting minimum support per band. Cohorts overlap.",
+  "repeats": "A = above and B = below the deepest clicked original rank. Both initial posts must have no click or active action, unique position and equal distance from this rank. Use the first subsequent train request exposing that user to that post, with start strictly after original end. same_query restricts this search to equal normalized text. per_side excludes missing or tied repeats separately. both requires both posts to recur. same_repeat_request additionally requires that their first repeat be together. same_repeat_request_and_band also requires the same repeat rank band (1-2, 3-5, 6-10, 11-20, 21-30). strong = like, collect, or clicked with page_time >= 10.",
+  "uncertainty": "Difference A minus B. Pointwise approximate 95% normal intervals using linearized ratios clustered on normalized query for gradient or user for repeat, corrected by K/(K-1) in variance. Blank for unidentifiable or degenerate variance. Rare events and few clusters make intervals unreliable. No correction for multiple comparisons.",
+  "limits": "Rank, re-exposure and follow-up rank are selected. Intent and user mix can change. The log does not measure attention or establish a causal rejection or rank effect."
+}

@@ -11,6 +11,7 @@ from compare import _rank_candidates, _request_starts
 from engagement_eval import evaluate
 from engagement_models import pointwise_predictions
 from features import _normalize_text
+from like_hits import evaluate_like_hits
 from position_avatar_fit import AVATAR_GROUPS
 from position_fit import fit_matched_curve
 from position_free_click import predict_click_models
@@ -167,6 +168,7 @@ def main():
         {"starting_order": name, **row}
         for name, rows in (("qilin", calibration), ("catboost_raw_click", stacked_calibration)) for row in rows
     ])
+    write_csv(args.output / "like_hits.csv", evaluate_like_hits(val, predictions))
 
 
 if __name__ == "__main__":

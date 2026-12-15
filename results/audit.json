@@ -1,0 +1,55 @@
+{
+  "users": [
+    6587,
+    2907
+  ],
+  "duplicate_notes": [
+    0,
+    0
+  ],
+  "shared_sessions": 0,
+  "bounds": [
+    1732726408,
+    1732726411,
+    1732726411,
+    1732735657,
+    1732735658
+  ],
+  "likes": [
+    4222,
+    995
+  ],
+  "n_skip_like_active": [
+    166694,
+    180,
+    201
+  ],
+  "rows_checked": [
+    35,
+    6811,
+    610
+  ],
+  "failed_metrics": [],
+  "reload_maxerr": {
+    "Y": 0.0,
+    "X": 0.0,
+    "pair_base": 0.0,
+    "pair_curve": 0.0,
+    "pair_above": 0.0,
+    "pair_below": 0.0,
+    "pos_base": 0.0,
+    "pos_curve": 0.0,
+    "guard": 0.0,
+    "equal_log": 0.0,
+    "equal_flat": 0.0,
+    "equal_local": 0.0,
+    "long": 0.0,
+    "likes": 0.0,
+    "multi": 0.0,
+    "requery": 0.0
+  },
+  "sbs_a_codes_match": true,
+  "sbs_b_codes_match": true,
+  "relevance_a_codes_match": true,
+  "relevance_b_codes_match": true
+}

@@ -1,0 +1,47 @@
+{
+  "dataset": "2d79000cef450b99f6423357ce86e5c132d32dd5",
+  "features": [
+    "e5_title_cosine",
+    "e5_query_minus_best_above",
+    "e5_query_minus_mean_above",
+    "e5_title_nearest_above",
+    "e5_title_mean_above",
+    "e5_title_to_best_above"
+  ],
+  "catboost": {
+    "iterations": 300,
+    "depth": 6,
+    "learning_rate": 0.05,
+    "random_seed": 42,
+    "loss_function": "RMSE",
+    "verbose": false,
+    "allow_writing_files": false
+  },
+  "bootstrap_seed": 20261121,
+  "bootstrap_draws": 2000,
+  "cutoff": 1732718979.0,
+  "early_requests": 21896,
+  "selected": {
+    "X": "cos_X",
+    "multi": "semantic_multi"
+  },
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "catboost": "1.2.10",
+    "pyarrow": "23.0.1"
+  },
+  "sha256": {
+    "study_semantic.py": "562c8158c7223667fa54093e916c80ccc0bce4701e87e15ad90b86ae61a82347",
+    "train.parquet": "7b5ff4313e872a90a408c1866198532a964eabd82c7d1f15bab53487bb15a161",
+    "val.parquet": "beed83f81cc7647e27922268d82728486bff9c15b417524a0404b96309340af0",
+    "models.npz": "31e4d32cc7f9e98f885681a28bcb2cad88ee0162b7f367db1ab93b8eb3e775e3",
+    "xt.npy": "59447966312e1f81b64f6bd8b44df419b84928e5ded8383d240deea4846bd1d6",
+    "xv.npy": "8f8d4a928ce27923d84b4e9f0e352ecc916059f1ae69e5ec2292e021657baec8",
+    "queries.npz": "43af0f2aeb15ac988d0902f250c68e33f8acfcd68be9973359e253da8e38829c",
+    "posts.parquet": "56ab9b23cd6ca25f5489eeea623fe70ff0046c07b27ee807e6de3081c22f7daa",
+    "xt_semantic.npy": "abcac23556e0ef2fec0840c3021392829359e55406a9f489cda7aa0e40d85c4f",
+    "xv_semantic.npy": "e2c37201e319796ebe0f880bb11cb65a9d9b9700f25e61217473301b4ed143e0",
+    "preds.npz": "ef9535e59dbda2bba4a32109904d953f57ebd34a117f6aea62054ec81e73ef81"
+  }
+}

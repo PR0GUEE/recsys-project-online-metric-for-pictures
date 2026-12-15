@@ -1,0 +1,10 @@
+{
+  "posts": 416273,
+  "unique": 395297,
+  "missing": 3,
+  "model": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "device": "mps",
+  "torch": "2.13.0",
+  "transformers": "5.22.2",
+  "seconds": 243.06450437499734
+}

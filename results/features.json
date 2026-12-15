@@ -1,0 +1,18 @@
+[
+  "title_unigram_jaccard",
+  "title_query_unigram_coverage",
+  "title_bigram_jaccard",
+  "title_query_bigram_coverage",
+  "query_in_title",
+  "content_prefix_unigram_jaccard",
+  "content_prefix_query_unigram_coverage",
+  "content_prefix_bigram_jaccard",
+  "content_prefix_query_bigram_coverage",
+  "query_in_content_prefix",
+  "normalized_title_length",
+  "normalized_content_prefix_length",
+  "note_text_missing",
+  "note_type=1.0",
+  "note_type=2.0",
+  "original_qilin_position"
+]

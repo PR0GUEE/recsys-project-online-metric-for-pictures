@@ -1,0 +1,30 @@
+{
+  "requests": 6811,
+  "rows": 91011,
+  "users": 2907,
+  "counts": {
+    "cached_order_mismatches": 0,
+    "order_changed": 2106,
+    "top_ten_order_changed": 1902,
+    "top_ten_membership_changed": 1019,
+    "first_changed": 35,
+    "lost_or_duplicated": 0
+  },
+  "ndcg": [
+    0.7025364427680548,
+    0.498401834228514,
+    0.052006856889507666
+  ],
+  "hits": [
+    232.0,
+    369.0,
+    460.0
+  ],
+  "max_abs_difference": 6.938893903907228e-17,
+  "model_reload_error": {
+    "return_cosine": 0.0,
+    "post": 0.0,
+    "history_like_factor": 1.6653345369377348e-16
+  },
+  "original_scores_max_error": 3.608224830031759e-15
+}

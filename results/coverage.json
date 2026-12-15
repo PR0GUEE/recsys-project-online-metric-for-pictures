@@ -1,0 +1,19 @@
+{
+  "preference_pairs": 1156834,
+  "requests_with_preference_pairs": 27611,
+  "local_pairs": 42134,
+  "requests_with_local_pairs": 14963,
+  "local_unclicked_like_pairs": 249,
+  "extra_pair_weight_before_normalization": 1170.113257307262,
+  "above_pairs": 42134,
+  "below_pairs": 62492,
+  "log_mass": 62824.84270487442,
+  "log_posts": 166493,
+  "flat_mass": 62824.84270487441,
+  "flat_posts": 166493,
+  "local_mass": 62824.84270487443,
+  "local_posts": 29982,
+  "short_requery_posts": 1569,
+  "seed": 42,
+  "common_strength": 0.25
+}

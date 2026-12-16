@@ -1,0 +1,23 @@
+{
+  "covered": 768,
+  "multi": 177,
+  "different_C": 579,
+  "different_Smatched": 320,
+  "original_exact_rows": 8647,
+  "retained_C_exact_rows": 1,
+  "retained_Smatched_exact_rows": 1,
+  "retained_D_exact_rows": 1,
+  "requests": 6811,
+  "users": 2907,
+  "candidates": 91011,
+  "with_like": 610,
+  "likes": 995,
+  "models": 34,
+  "min_start": 1732726411.0,
+  "max_end": 1732735657.0,
+  "common_users_train": 2001,
+  "shared_sessions_train": 0,
+  "bootstrap": 2000,
+  "seed": 20261121,
+  "plan_sha256": "f44f51dfc6ab2b7825827883b3060e9526aae654742db303c965e22e3f0eb7db"
+}

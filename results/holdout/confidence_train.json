@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "requests": 27995,
+  "pairs": 1156834,
+  "requests_with_pairs": 27611,
+  "ambiguous_position_rows": 344,
+  "matched_requests": 19772,
+  "matched_winners": 43022,
+  "bracketed_pairs": 24665,
+  "between_changed_requests": 5300,
+  "between_changed_winners": 10055,
+  "raw_bonus_per_matched_request": 0.1,
+  "bonus_pairs": {
+    "conf_far": 435298,
+    "conf_near": 97922,
+    "conf_between": 82327
+  }
+}

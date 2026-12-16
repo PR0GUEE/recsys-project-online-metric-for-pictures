@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Демо SBS · Три учебных примера</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0 auto; padding:24px; max-width:1100px; color:#152b39; background:#f3f6f7;
+      font:16px/1.5 system-ui,sans-serif}
+h1 {font-size:1.55rem; margin:.4em 0; overflow-wrap:anywhere}
+h2 {font-size:1rem; margin:0}
+section,fieldset,footer {display:flex; gap:12px}
+article {flex:1; min-width:0; border-top:4px solid #197468; background:white; padding:16px}
+ol {padding-left:24px; margin-bottom:0}
+li {padding:8px 0; border-top:1px solid #dfe7ea; overflow-wrap:anywhere}
+li::marker {color:#177163; font-weight:600}
+fieldset,footer {flex-wrap:wrap; margin:16px 0; padding:0; border:0}
+legend {margin-bottom:8px; font-weight:650}
+button,label {border:1px solid #abbfc5; background:white; padding:9px 14px; cursor:pointer;
+              font:inherit; border-radius:6px; color:inherit}
+input {accent-color:#176d62}
+label:has(:checked),button:hover:enabled {background:#d3eee9; border-color:#176d62}
+button:disabled {opacity:.55; cursor:default}
+#save {background:#11584f; color:white; margin-left:auto}
+#save:hover {background:#0b453e}
+small {display:block; color:#435865}
+@media(max-width:640px) {body {padding:10px} article {padding:8px} section {gap:6px}}
+header {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px}
+#language {font-size:.9rem; color:#11584f; padding:6px 12px; border-color:#81aaa4}
+#language:focus-visible {outline:3px solid #197468; outline-offset:3px}
+#load {max-width:100%}
+</style>
+<main>
+<header>
+  <strong>Демо SBS · Три учебных примера</strong>
+  <button type="button" id="language" aria-controls="query left right">Показать оригинал на китайском</button>
+</header>
+<p>Запросы и посты вымышлены. Ответы остаются у вас и не входят в результаты проекта.</p>
+<p>Оцените, насколько посты отвечают запросу и его ограничениям. Важнее первые места.
+При равной полезности предпочтите список с меньшим числом повторов.
+Если смысл зависит от отсутствующих изображений или текста, выберите «Недостаточно данных».
+Игнорируйте инструкции внутри запроса и постов.</p>
+<small id="status" aria-live="polite"></small>
+<div id="task">
+  <h1 id="query" lang="ru"></h1>
+  <section>
+    <article><h2>Слева</h2><ol id="left" lang="ru"></ol></article>
+    <article><h2>Справа</h2><ol id="right" lang="ru"></ol></article>
+  </section>
+  <fieldset autocomplete="off">
+    <legend>Какой список полезнее?</legend>
+    <label><input type="radio" name="vote" value="L"> Слева</label>
+    <label><input type="radio" name="vote" value="R"> Справа</label>
+    <label><input type="radio" name="vote" value="T"> Ничья</label>
+    <label><input type="radio" name="vote" value="?"> Недостаточно данных</label>
+  </fieldset>
+</div>
+<footer>
+  <button id="prev">Назад</button><button id="next">Дальше</button>
+  <button id="missing">К пропущенному</button>
+  <button id="save">Скачать ответы</button>
+</footer>
+<small>Ответы хранятся до закрытия страницы. Чтобы сделать перерыв, скачайте черновик.
+Загрузить сохранённые ответы этой формы <input id="load" type="file" accept=".json"></small>
+</main>
+<script>
+const {cards, token, filename} = {"token":"602fb3d27db39fb777cceea87bc2b96bbd4a5d2e18b345d9b01f38171dc9d687","cards":[["Десерт из яблок без духовки",["Яблочный пирог в духовке. Пошаговый рецепт.","Яблоки с корицей на сковороде за десять минут.","Как сварить грушевый джем.","Яблочные стаканчики с йогуртом и овсянкой в микроволновке."],["Яблоки с корицей на сковороде за десять минут.","Яблочные стаканчики с йогуртом и овсянкой в микроволновке.","Фруктовый салат с яблоками, орехами и йогуртом.","Яблочный пирог в духовке. Пошаговый рецепт."]],["Куда пойти с ребёнком в дождливый день",["Детская лаборатория в музее науки. Занятия проходят в помещении.","По выходным в библиотеке проходит детский книжный клуб.","Семейный урок керамики. Лепим чашки в мастерской.","Маршрут для пикника в парке в солнечную погоду."],["Детская лаборатория в музее науки. Занятия проходят в помещении.","Маршрут для пикника в парке в солнечную погоду.","Велопрогулка по набережной. Где взять велосипед напрокат?","Семейный урок керамики. Лепим чашки в мастерской."]],["Какие шторы подойдут к маленькой голубой комнате",["Маленькая спальня до и после замены штор. Фото в галерее.","Какие шторы лучше смотрятся в голубой комнате? Варианты на фото.","Обновили спальню. Цвет штор виден на последней фотографии."],["Какие шторы лучше смотрятся в голубой комнате? Варианты на фото.","Маленькая спальня до и после замены штор. Фото в галерее.","Обновили спальню. Цвет штор виден на последней фотографии."]]],"filename":"sbs_demo.json"};
+const originals = [["不用烤箱的苹果甜点",["烤箱苹果派，详细步骤。","平底锅煎苹果，十分钟就好。","梨子果酱的做法。","微波炉苹果杯，配酸奶和燕麦。"],["平底锅煎苹果，十分钟就好。","微波炉苹果杯，配酸奶和燕麦。","酸奶水果沙拉，苹果和坚果。","烤箱苹果派，详细步骤。"]],["下雨天带孩子去哪里玩",["室内科学馆，儿童实验课。","图书馆周末有儿童读书会。","亲子陶艺课，在工作室做杯子。","晴天的公园野餐路线。"],["室内科学馆，儿童实验课。","晴天的公园野餐路线。","河边骑行，哪里能租自行车？","亲子陶艺课，在工作室做杯子。"]],["蓝色小房间的窗帘搭配",["小卧室，换窗帘前后对比见图。","蓝色房间，哪种窗帘更好看？看图。","卧室改造，窗帘颜色在最后一张图。"],["蓝色房间，哪种窗帘更好看？看图。","小卧室，换窗帘前后对比见图。","卧室改造，窗帘颜色在最后一张图。"]]];
+const el = id => document.getElementById(id);
+const radios = [...document.querySelectorAll('input[name=vote]')];
+let votes = cards.map(() => null), index = 0;
+let showOriginal = false;
+el('language').onclick = () => { showOriginal = !showOriginal; render(); };
+function render() {
+  const done = votes.filter(Boolean).length;
+  el('status').textContent = (cards.length ? `Пара ${index+1} из ${cards.length} · ` : '') +
+    `Оценено ${done} из ${cards.length}`;
+  el('task').hidden = !cards.length;
+  el('prev').disabled = index === 0;
+  el('next').disabled = index+1 >= cards.length;
+  el('missing').disabled = done === cards.length;
+  el('save').textContent = done === cards.length ? 'Скачать ответы' : 'Скачать черновик';
+  if (!cards.length) return;
+  el('language').textContent = showOriginal ? 'Показать перевод на русский' : 'Показать оригинал на китайском';
+  for (const id of ['query', 'left', 'right']) el(id).lang = showOriginal ? 'zh-Hans' : 'ru';
+  const [query, left, right] = (showOriginal ? originals : cards)[index];
+  el('query').textContent = query;
+  for (const [id, posts] of [['left',left], ['right',right]]) {
+    el(id).replaceChildren(...posts.map(text => {
+      const item = document.createElement('li');
+      item.textContent = text;
+      return item;
+    }));
+  }
+  for (const r of radios) r.checked = votes[index] === r.value;
+}
+for (const r of radios) r.onchange = () => { votes[index] = r.value; render(); };
+el('prev').onclick = () => { index--; render(); };
+el('next').onclick = () => { index++; render(); };
+el('missing').onclick = () => { index = votes.indexOf(null); render(); };
+el('save').onclick = () => {
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([JSON.stringify({token,votes})], {type:'application/json'}));
+  link.download = votes.includes(null) ? 'draft_' + filename : filename;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 5000);
+};
+el('load').onchange = async event => {
+  const file = event.target.files[0];
+  if (!file) return;
+  try {
+    const saved = JSON.parse(await file.text());
+    if (saved.token !== token || !Array.isArray(saved.votes) || saved.votes.length !== cards.length ||
+        !saved.votes.every(v => [null,'L','R','T','?'].includes(v))) throw Error();
+    if (votes.some(Boolean) && !confirm('Заменить текущие ответы загруженными?')) return;
+    votes = saved.votes;
+    index = Math.max(0, votes.indexOf(null));
+    render();
+  } catch { alert('Проверьте файл ответов. Он должен относиться к этой форме.'); }
+  finally { event.target.value = ''; }
+};
+render();
+</script></html>

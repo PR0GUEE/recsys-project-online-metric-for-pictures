@@ -56,10 +56,11 @@ def relevance():
     write_cards("relevance", rows, rng)
 
 
-def sbs():
+def sbs(scores=None):
     rng = np.random.default_rng(1231214)
     _, val = frames()
-    scores = {**np.load(WORK / "models.npz"), **np.load(WORK / "expansion.npz")}
+    if scores is None:
+        scores = {**np.load(WORK / "models.npz"), **np.load(WORK / "expansion.npz")}
     starts = _request_starts(val)
     sizes = np.diff(starts, append=len(val))
     group = np.repeat(np.arange(len(starts)), sizes)

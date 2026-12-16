@@ -1,6 +1,8 @@
 # Ранжирование постов в поиске Qilin
 
-[Краткий отчёт по 18 гипотезам и новым датасетам](SUMMARY.md)
+[Краткий отчёт по 18 гипотезам](SUMMARY.md)
+
+[Проверка гипотез на Qilin, AdSERP, Яндексе, Expedia и KuaiSAR](experiments/cross-study/README.md) · [Сравнение весов обучающих пар](experiments/cross-study/comparison.csv)
 
 [Результаты и разбор экспериментов](VALIDATION.md) · [Каталог экспериментов](Qilin-experiments.md) · [Исходный план H1 и H2](STUDY_DESIGN.md) · [Как запустить модели](REPRODUCE.md)
 

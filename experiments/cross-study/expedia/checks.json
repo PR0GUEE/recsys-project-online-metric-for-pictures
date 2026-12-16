@@ -1,0 +1,8 @@
+{
+  "metrics_verified": 160,
+  "hashes": {
+    "diagnostics.py": "cc98f3832fe3ef7a056f810aab2b7510f0bb7887f4bf6caab928ee960d76aedb",
+    "slices.csv": "958cfd3d90eaabd203451c8d08c3bbecdfe9bd771e2f6abbc428e0efa5c08513",
+    "neighbors.csv": "d463f3ad1e4efe3c4abbc08115c35bf78a275d8c626d543c534e2b6e5a928e32"
+  }
+}

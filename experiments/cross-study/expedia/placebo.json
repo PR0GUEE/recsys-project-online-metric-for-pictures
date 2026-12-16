@@ -1,0 +1,14 @@
+{
+  "seconds": 133.38021066601505,
+  "train_matched": 8790,
+  "seeds": [
+    13,
+    37
+  ],
+  "hashes": {
+    "study.py": "df29d9586a751c136fffedd4061c21b77ad7e80bc87e522e9bf4acf5d51a4d1e",
+    "diagnostics.py": "cc98f3832fe3ef7a056f810aab2b7510f0bb7887f4bf6caab928ee960d76aedb",
+    "placebo.py": "fc8d1146c66303fd50417ab4f081cb4283b0ca6033b75813173b4dc778f282c3",
+    "placebo.csv": "0b2483d9acc86c4fa7d9e3dc24540599cad111d9fa82fdc287ef7e0d91578ab4"
+  }
+}

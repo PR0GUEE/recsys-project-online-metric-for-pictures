@@ -1,0 +1,49 @@
+{
+  "xml_hash_mismatches": 0,
+  "total": 2776,
+  "lead_trials": 2752,
+  "lead_median_px": 75.6921211417682,
+  "lead_far_250": 407,
+  "gap": {
+    "trials": 2764,
+    "no_click": 1,
+    "outside": 107,
+    "multi_match": 0,
+    "single_match": 2656,
+    "matched_with_gaze": 2655,
+    "multiple_clicks": 101,
+    "n_rows": 36407,
+    "n_users": 47
+  },
+  "tight": {
+    "trials": 2764,
+    "no_click": 1,
+    "outside": 108,
+    "multi_match": 0,
+    "single_match": 2655,
+    "matched_with_gaze": 2654,
+    "multiple_clicks": 101,
+    "n_rows": 36378,
+    "n_users": 47
+  },
+  "hybrid": {
+    "trials": 2776,
+    "no_click": 1,
+    "outside": 142,
+    "multi_match": 0,
+    "single_match": 2633,
+    "matched_with_gaze": 2632,
+    "multiple_clicks": 101,
+    "n_rows": 37389,
+    "n_users": 47
+  },
+  "checksums": {
+    "adserp_aois_by_trial_id_typed_gapfill.csv": "5e189cdddda0fe0ae32365ecf565fb9373de7ce358d1da28910ff85865bd4c0f",
+    "tight.csv": "b543d5ebd59110a14366a916abb1b7390298855b0d202f03d4220bb6ba38f011",
+    "hybrid.csv": "f6c0ec898924da0be687d879df435c7628007acdf8dd29370507b4be859b8f65",
+    "fixation-data.zip": "8ad5ae842388d4600f6e76a0023c78271d58c2a0d84b0a9d0ac03cff9881b0c6",
+    "mouse-movement-data.zip": "3568b8854282544a9972d1b6bcb758b01fb87a1c0799d078d06095c9d6190a00",
+    "geometry.json": "8ef0abc922b39c09fe84b7e7cc1262b07111b8b680faa5724aa4367e49a925df",
+    "trial-metadata.zip": "41593a302574dbaa13fcb5f0ce247154d4e62ba80ae3e31d90ba30e0f445cc7a"
+  }
+}

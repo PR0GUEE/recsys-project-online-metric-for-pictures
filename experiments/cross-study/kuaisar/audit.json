@@ -1,0 +1,53 @@
+{
+  "train": {
+    "rows": 1691741,
+    "sessions": 152233,
+    "users": 14484,
+    "positive_rows": 197991,
+    "zero_click": 58521,
+    "history_rows": 1898146,
+    "history_end_ms": 1685116796113,
+    "begin_ms": 1685203200473,
+    "end_ms": 1685807995427,
+    "padding": 53537,
+    "duplicate_rows": 10052
+  },
+  "test": {
+    "rows": 435887,
+    "sessions": 45948,
+    "users": 6015,
+    "positive_rows": 50604,
+    "zero_click": 22683,
+    "history_rows": 4484867,
+    "history_end_ms": 1685894398620,
+    "begin_ms": 1685980812605,
+    "end_ms": 1686326396920,
+    "padding": 21132,
+    "duplicate_rows": 2771
+  },
+  "source": {
+    "rows": 5059169,
+    "sessions": 452541,
+    "users": 25705,
+    "phrases": 281957
+  },
+  "overlap": {
+    "users": 5544,
+    "sessions": 0
+  },
+  "runtime": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1",
+    "catboost": "1.2.10",
+    "python": "3.12.14",
+    "platform": "macOS-26.5.2-arm64-arm-64bit",
+    "seed": 3901,
+    "elapsed_seconds": 170.79
+  },
+  "sha256": {
+    "experiment.py": "967f30666577fa19921b7178ecedbd2a5ae2e1b36456f7a40ef0026795ea4328",
+    "scoring.py": "ba6da1b78afafe6ea2679480c4c463a15f8ed25a061d6fa9e4c69224dacbe50b",
+    "metrics.csv": "43299fcf5fe8d00e47be80eca8e18a6d808ce7f71e490cf2352ffb53fec28522"
+  }
+}

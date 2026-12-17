@@ -1,0 +1,43 @@
+{
+  "side": "val",
+  "k": 8,
+  "similarity": 0.9,
+  "clusters": 3,
+  "temperature": 0.03,
+  "weight": 0.25,
+  "bootstrap": 2000,
+  "seed": 20261121,
+  "train_end": 1732726408,
+  "first": 1732726411,
+  "requests": 6811,
+  "rows": 91011,
+  "users": 2907,
+  "strong_transitions": 3038,
+  "rewritable": 3051,
+  "peer_gate_std": [
+    0.2720071077346802,
+    0.3074248433113098,
+    0.28959187865257263
+  ],
+  "sha256": {
+    "intent_context.py": "8b80288dc131315386dcee8d92a7e9d4e2519bf5116b759c6e4d882f75da33b0",
+    "intent_net.py": "7773afde0f960cd6add600b8a14ecde4c95738e781a8b3d71a1b2b518173db1c",
+    "run_intents.py": "6da122b9a08e9cfc4a8fc889b33c9d4f14b11970a2ecb413f16ad8667aad6b63",
+    "train.parquet": "7b5ff4313e872a90a408c1866198532a964eabd82c7d1f15bab53487bb15a161",
+    "queries.npz": "fc4f30277549399611a24a6bcdad9de303c1d8a837a40048627b19756d94ff84",
+    "training.json": "1b684cb3753aea6db854bd8d42d8961b7f1ea529b11ecc0bea0a4fca941d5bb3",
+    "val.parquet": "beed83f81cc7647e27922268d82728486bff9c15b417524a0404b96309340af0",
+    "own_17.pt": "686d29732241ae2ae9d5a23684dc3ac8dc89d349f2b55d76fbbd5f8c29c96f77",
+    "own_42.pt": "aa801d911ad404e7b67e05c914f36b8f8bb01a2a12b44ae9104a2856111c7085",
+    "own_91.pt": "2b8d6e698ab56e5134c4315bd00af2587d4bd3268e0c8329a84b625c525249e7",
+    "positive_17.pt": "9c2f5230915d0d0348915b69f0bb4557fe3205367f286fcdce125e781111e696",
+    "positive_42.pt": "5429e0a0353e55f98aa72e4bc7e4dc7a00014bd938e3bdd7228ecd7c3df62053",
+    "positive_91.pt": "eb83d656a9b895bf5326596116206c964a1ca4de9c57a108fe3a1ee698cf7c04",
+    "query_17.pt": "e5e08579820b04bc6b1b832198f4df0e638a7b81ac088c82813c00612c78c122",
+    "query_42.pt": "53eb9b94bec5d04482d1d5d36dd69158808072c5aa9b31dac81e812ced21366e",
+    "query_91.pt": "8ca6987fba0b0b68c7427252f6e8898160103c944d288bd5e926716259fbec7c",
+    "shown_17.pt": "99cddcad259d5c39891918473ce4d4807d9d9ee7932328a90b1ac3c9674a6b15",
+    "shown_42.pt": "8c594c07b01705c7d20530e16b1de00446788e25d3c64b53738470709bb66f31",
+    "shown_91.pt": "8f1d05791ea5899e3e1ff2c103868e59ccb5ad791acf3ba37c119c615c0c8336"
+  }
+}

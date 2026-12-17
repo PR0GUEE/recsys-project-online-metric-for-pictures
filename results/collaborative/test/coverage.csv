@@ -1,0 +1,12 @@
+model,total,hints,beyond_D,liked,differs_C,changed5_on_support,changed5_with_like
+user_post_shown,6191,418,325,36,327,124,14
+user_topic_shown,6191,3164,2709,309,2204,912,108
+slate_topic_shown,6191,4650,3959,482,2947,1242,145
+item_post_shown,6191,1567,972,151,1135,386,36
+user_post_click,6191,85,61,8,68,30,3
+user_topic_click,6191,2629,2230,255,1921,736,86
+slate_topic_click,6191,4479,3789,456,2880,1205,140
+item_post_click,6191,702,226,72,520,158,13
+mix_C,6191,6191,5454,623,0,1602,176
+mix_D,6191,737,0,87,562,224,28
+mix_D_item,6191,963,226,103,740,259,32

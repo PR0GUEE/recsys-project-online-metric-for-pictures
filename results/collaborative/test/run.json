@@ -1,0 +1,30 @@
+{
+  "split": "test",
+  "train_queries": 27995,
+  "rows": 91107,
+  "requests": 6191,
+  "users": 2548,
+  "train_last": 1732726408.0,
+  "first": 1732735658.0,
+  "e5_min": 0.9,
+  "k": 8,
+  "weight": 0.25,
+  "bootstrap": 2000,
+  "seed": 20261121,
+  "python": "3.12.14",
+  "packages": {
+    "catboost": "1.2.10",
+    "scipy": "1.18.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyarrow": "23.0.1"
+  },
+  "sha256": {
+    "run_collaborative.py": "c32e865fa647381a3445eea0747548b64151ab818d5f6a9c18d0f455ff2f9195",
+    "collaborative.py": "535052bcd4a68188e76e2c3dca4c27221bdafbfa63f9503205e3266534a17bad",
+    "X.cbm": "5795b9a171028b9b33a766091ea0403b3f7317cacbb42b7700a547f218194f9a",
+    "train.parquet": "7b5ff4313e872a90a408c1866198532a964eabd82c7d1f15bab53487bb15a161",
+    "queries.npz": "fc4f30277549399611a24a6bcdad9de303c1d8a837a40048627b19756d94ff84",
+    "test.parquet": "2604e30668fead26a5db0a1b167f0c989405391e375b358103fc5dc278bf1846"
+  }
+}
